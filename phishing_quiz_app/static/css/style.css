@@ -1,0 +1,419 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+}
+.consentpagecont{
+    border: 2px solid rgb(128 70 0 / 36%);
+    padding: 55px;
+    border-radius: 25px;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: center; /* Centers horizontally along the main axis */
+    align-items: center;     /* Centers vertically along the cross axis */
+}
+.scenario-box {
+    background: linear-gradient(135deg, #f5f9ff, #eef4ff);
+    border-left: 6px solid #2b6cb0;
+    padding: 18px 20px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.scenario-box h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    color: #2b6cb0;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.scenario-box p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #333;
+}
+
+.scenario-box strong {
+    color: #1a365d;
+}
+.pretestcont{
+    max-width: 800px;
+    margin: auto;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+}
+.instructions {
+    background: #f0f4f8;
+    padding: 15px;
+    border-left: 4px solid #007bff;
+}
+
+.progress {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+.email-card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.options label {
+    display: block;
+    margin: 10px 0;
+}
+
+.btn-primary {
+    background-color: #007bff;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    cursor: pointer;
+}
+.info-card {
+    background: #f8f9fa;
+    padding: 15px;
+    margin: 20px 0;
+    border-left: 4px solid #007bff;
+}
+.admin-actions a {
+    display: inline-block;
+    margin-right: 10px;
+}
+
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+    padding: 10px 16px;
+    text-decoration: none;
+}
+/* -------- Admin Login Styling -------- */
+
+
+.login-body {
+    height: auto;
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)
+        ),
+        url("/static/images/phishing-bg.jpg") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    background: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.login-container h1 {
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.login-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.login-form .form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+.login-form label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 9px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-form input:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+.full-width {
+    width: 100%;
+}
+
+.error-message {
+    color: #dc3545;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* -------- Admin Dashboard Styling -------- */
+
+/* -------- Admin Results Table -------- */
+
+/* -------- Research Results Table -------- */
+
+.table-wrapper {
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    padding: 15px;
+}
+
+.research-table {
+    border-collapse: collapse;
+    min-width: 1600px;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+}
+
+.research-table th,
+.research-table td {
+    padding: 8px 10px;
+    border: 1px solid #e0e0e0;
+    white-space: nowrap;
+}
+
+.research-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+}
+
+.group-header th {
+    font-size: 13px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.pre-header {
+    background: #0d6efd;
+}
+
+.post-header {
+    background: #198754;
+}
+
+.research-table thead tr:nth-child(2) th {
+    background: #f1f3f5;
+    color: #333;
+    font-weight: 600;
+}
+
+.research-table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+.research-table tbody tr:hover {
+    background: #eef5ff;
+}
+
+.email-cell {
+    text-align: left;
+    font-weight: 500;
+    color: #333;
+}
+
+/* -------- Dashboard Navbar -------- */
+
+.dashboard-navbar {
+    background: linear-gradient(90deg, #0d6efd, #084298);
+    color: #ffffff;
+    padding: 14px 25px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.2);
+}
+
+.nav-title {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.nav-right {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    transition: background 0.2s ease;
+}
+
+/* Download Button */
+.download-btn {
+    background: #198754;
+}
+
+.download-btn:hover {
+    background: #146c43;
+}
+
+/* Logout Button */
+.logout-btn {
+    background: #dc3545;
+}
+
+.logout-btn:hover {
+    background: #b02a37;
+}
+
+
+/* Section & Action Bar */
+.section-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.action-bar {
+    margin-bottom: 15px;
+}
+
+/* -------- Dashboard Header -------- */
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.dashboard-header h1 {
+    font-size: 26px;
+    margin: 0;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: #ffffff;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: #b02a37;
+}
+
+
+.logout-link {
+    color: #dc3545;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.dashboard-intro {
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.card p {
+    color: #555;
+    margin-bottom: 15px;
+}
+.question-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.question-card p {
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+    color: #1a202c;
+}
+
+.question-card label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    color: #2d3748;
+    cursor: pointer;
+}
+
+.question-card input[type="radio"] {
+    margin-right: 8px;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+.question-card:hover {
+    border-color: #2b6cb0;
+    box-shadow: 0 4px 14px rgba(43, 108, 176, 0.15);
+}
+.correct {
+    background-color: #d4edda;
+    color: #155724;
+    font-weight: 600;
+}
+.incorrect {
+    background-color: #f8d7da;
+    color: #721c24;
+    font-weight: 600;
+}
+

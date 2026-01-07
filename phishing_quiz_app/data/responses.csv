@@ -1,0 +1,12 @@
+7139,Pre-Test,Email 1,phishing,Yes
+7139,Post-Test,Email 2,phishing,Yes
+8048,Pre-Test,Email 1,legitimate,No
+8048,Post-Test,Email 2,phishing,Yes
+3927,Pre-Test,Email 1,phishing,Yes
+3927,Post-Test,Email 2,legitimate,No
+4769,Pre-Test,Email 1,phishing,Yes
+4769,Post-Test,Email 2,phishing,Yes
+5709,Pre-Test,Email 1,phishing,Yes
+7512,Pre-Test,Email 1,legitimate,No
+pre,D,C,A,C,C
+post,phishing,,,,
